@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://windsjp00171-star.github.io/CLAUDE-DESIGN/sitemap.xml
+Sitemap: https://windsjp00171-star.github.io/vibe-coding-course/sitemap.xml
